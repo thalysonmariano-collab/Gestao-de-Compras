@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="INSERT_OR_UPDATE">
+        <canvas display_value="">2a34182383883210fb2ef2d6feaad32b</canvas>
+        <component display_value="Rich text">2d56f06d55f46bbd4e79b5e624beb940</component>
+        <component_props>{"html":"&lt;p&gt;&lt;strong&gt;CapEx&amp;nbsp;(Capital Expenditure ou despesa de capital)&lt;/strong&gt; s&amp;atilde;o investimentos de longo prazo em ativos que a empresa usar&amp;aacute; por mais de um ano, como a compra de equipamentos, edif&amp;iacute;cios ou patentes, visando o crescimento e melhoria da empresa&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;div id=\"m-x-content\"&gt;\n&lt;div data-gt=\"false\"&gt;\n&lt;div data-ved=\"2ahUKEwj4qICBsPGPAxXtFbkGHZaOLFcQ2b4KegQIKhAG\" data-hveid=\"CCoQBg\" data-kpfbbcast=\"\" data-ve-view=\"\"&gt;\n&lt;div id=\"v-DTaLjNFu2r5OUPlp2yuQU_tts-scoped-element\" data-ved=\"2ahUKEwj4qICBsPGPAxXtFbkGHZaOLFcQ274KegQIKhAH\"&gt;\n&lt;div data-ved=\"2ahUKEwj4qICBsPGPAxXtFbkGHZaOLFcQ7uAMegQIKhAI\" data-hveid=\"CCoQCA\"&gt;\n&lt;div data-rl=\"pt\"&gt;\n&lt;section&gt;\n&lt;div data-host-wiz-contract-name=\"gws_wizbind\"&gt;\n&lt;div data-scope-id=\"turn\"&gt;\n&lt;div dir=\"ltr\" data-hveid=\"CAEIABAA\" data-ved=\"2ahUKEwj4qICBsPGPAxXtFbkGHZaOLFcQ2O0OegYIAQgAEAA\" data-wiz-uids=\"Fct2Ze_2\" data-aimmrs=\"true\" data-subtree=\"aimc\"&gt;\n&lt;div dir=\"ltr\" data-ved=\"2ahUKEwj4qICBsPGPAxXtFbkGHZaOLFcQ3KYQegYIAQgAEAE\" data-xid=\"VpUvz\" data-container-id=\"main-col\"&gt;\n&lt;div data-hveid=\"CAEIABAC\"&gt;&lt;strong&gt;OpEx (Operational Expenditure ou despesa operacional)&lt;/strong&gt; s&amp;atilde;o os custos recorrentes e de curto prazo para manter as opera&amp;ccedil;&amp;otilde;es do dia a dia, como sal&amp;aacute;rios, aluguel e mat&amp;eacute;ria-prima. A diferen&amp;ccedil;a fundamental &amp;eacute; o per&amp;iacute;odo de benef&amp;iacute;cio: CapEx &amp;eacute; para o longo prazo, enquanto OpEx &amp;eacute; para o funcionamento cont&amp;iacute;nuo.&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/section&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;"}</component_props>
+        <h>14</h>
+        <name/>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-24 12:20:03</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>2fb23c7f8300b210fb2ef2d6feaad3ba</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Gestao de Compras" source="x_793608_gestao_0">550285e183403610d1869cc0deaad3c6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Gestao de Compras">550285e183403610d1869cc0deaad3c6</sys_scope>
+        <sys_update_name>par_dashboard_widget_2fb23c7f8300b210fb2ef2d6feaad3ba</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-24 12:58:23</sys_updated_on>
+        <visualization/>
+        <w>1</w>
+        <widget_props/>
+        <x>0</x>
+        <y>14</y>
+    </par_dashboard_widget>
+</record_update>

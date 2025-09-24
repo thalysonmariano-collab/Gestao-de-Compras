@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-24 12:56:37</sys_created_on>
+        <sys_id>931b74bb8340b210fb2ef2d6feaad374</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>.x_793608_gestao_0.solicitante_financeiro</sys_name>
+        <sys_package display_value="Gestao de Compras" source="x_793608_gestao_0">550285e183403610d1869cc0deaad3c6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Gestao de Compras">550285e183403610d1869cc0deaad3c6</sys_scope>
+        <sys_security_acl display_value="x_793608_gestao_0_demanda.comments">971b74bb8340b210fb2ef2d6feaad36c</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_931b74bb8340b210fb2ef2d6feaad374</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-24 12:56:37</sys_updated_on>
+        <sys_user_role display_value="x_793608_gestao_0.solicitante_financeiro" name="x_793608_gestao_0.solicitante_financeiro">35c51b828344b210fb2ef2d6feaad301</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

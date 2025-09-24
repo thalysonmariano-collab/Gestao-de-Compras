@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="6bc9196583c8f210fb2ef2d6feaad3cf" extends="sys_import_set_row" label="Gestao 0 1758122661096" max_length="40" name="x_793608_gestao_0_1758122661096" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Nome" label="Nome " max_length="40" name="u_nome" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Tipo" label="Tipo" max_length="40" name="u_tipo" type="string"/>
+    </element>
+</database>
